@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Akanksha%20Kale&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Backend%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Full-Stack+Applications;Developing+AI-Powered+Solutions;Java+%7C+Spring+Boot+%7C+React+%7C+Node.js;Turning+Ideas+Into+Real-World+Projects;150%2B+DSA+Problems+Solved)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Full-Stack+Applications;Developing+AI-Powered+Solutions;React+%7C+Node.js+%7C+REST+APIs;Turning+Ideas+Into+Real-World+Projects;150%2B+DSA+Problems+Solved)](https://git.io/typing-svg)
 
 <br/>
 
@@ -38,7 +38,7 @@ I enjoy developing scalable full-stack applications, designing REST APIs, and bu
 
 - 🎓 Pursuing B.Tech in Computer Engineering (2023–2027).
 - 💻 Interested in Full-Stack Development, Backend Engineering and AI.
-- 🚀 Experienced in developing applications using React, Node.js, Java and Spring Boot.
+- 🚀 Experienced in developing applications using React and Node.js.
 - ☁️ Exploring AWS, cloud technologies and scalable application architecture.
 - 🧠 Solved 150+ Data Structures and Algorithms problems.
 - 🤝 ACM-W Membership Chair & Marketing Head at PCCOE.
@@ -177,7 +177,6 @@ I enjoy developing scalable full-stack applications, designing REST APIs, and bu
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
-<!-- <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> -->
 </p>
 
 ### Databases
