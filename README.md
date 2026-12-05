@@ -77,8 +77,11 @@ I enjoy developing scalable full-stack applications, designing REST APIs, and bu
 
 **AI-Powered Career Development Platform**
 
+<a href="https://dreamcanvas-murex.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Project-Visit-2EA44F?style=flat&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://github.com/Akanksha123B1B159/DreamCanvas">
-<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=flat&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Code-GitHub-181717?style=flat&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
